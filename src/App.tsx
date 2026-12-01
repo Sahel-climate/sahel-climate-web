@@ -4,6 +4,7 @@ import Navbar from "./components/navbar/Navbar";
 import Hero from "./components/hero/Hero";
 import About from "./components/about/About";
 import Programmes from "./components/programmes/Programmes";
+import Field from "./components/field/Field";
 
 import Impact from "./components/impact/Impact";
 import ImpactMore from "./components/impact/ImpactMore";
@@ -55,6 +56,7 @@ const App = () => {
         <About />
 
         <Programmes />
+        <Field />
         <ImpactMore />
 
         <Impact />

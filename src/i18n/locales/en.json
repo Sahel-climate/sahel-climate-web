@@ -167,6 +167,76 @@
     ]
   },
 
+  "field": {
+    "title": "In the field",
+    "intro": "Discover how our programmes translate into concrete action across the communities we serve.",
+    "region": "Field projects",
+    "prev": "Previous project",
+    "next": "Next project",
+    "pause": "Pause slideshow",
+    "play": "Play slideshow",
+    "goTo": "Go to project",
+    "photoSoon": "Photo coming soon",
+    "items": [
+      {
+        "id": "children-maroua",
+        "programme": "Child protection",
+        "year": "2025",
+        "figure": 125,
+        "unit": "children",
+        "text": "A hot, balanced meal every day, with talks on hygiene, children’s rights and life skills."
+      },
+      {
+        "id": "children-garoua",
+        "programme": "Child protection",
+        "year": "2025",
+        "figure": 73,
+        "unit": "children",
+        "text": "Hot meals made from local food, clean water and a snack, served alongside educational talks."
+      },
+      {
+        "id": "health-north",
+        "programme": "Health",
+        "year": "2025",
+        "figure": 35265,
+        "unit": "people",
+        "text": "Community sessions, radio shows and voluntary screening on diabetes, cancer and heart disease."
+      },
+      {
+        "id": "climate-far-north",
+        "programme": "Climate action",
+        "year": "2025",
+        "figure": 21208,
+        "unit": "people",
+        "text": "Water and soil conservation, drought-resistant seeds and agroforestry, explained to farming families."
+      },
+      {
+        "id": "food-maroua",
+        "programme": "Food security",
+        "year": "2024",
+        "figure": 4520,
+        "unit": "households",
+        "text": "Maize, millet, sorghum, rice and groundnuts sold at cost price through the June to September lean season."
+      },
+      {
+        "id": "food-garoua",
+        "programme": "Food security",
+        "year": "2024",
+        "figure": 2200,
+        "unit": "households",
+        "text": "Grain grown on our own fields around Pakete, Pitoa and Wouro Labbo, then resold at cost."
+      },
+      {
+        "id": "wash-garoua-maroua",
+        "programme": "Water and hygiene",
+        "year": "2023",
+        "figure": 5794,
+        "unit": "households",
+        "text": "Hygiene sessions in low-income districts: handwashing, water treatment and cholera prevention."
+      }
+    ]
+  },
+
   "impact": {
     "title": "Results we can show",
     "intro": "Between 2023 and 2025 SCA gave food support to 13,270 households in two years and ran awareness campaigns that reached more than 180,000 people.",
