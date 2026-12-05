@@ -163,7 +163,7 @@ const PaymentMethods = ({ content }: PaymentMethodsProps) => {
         {((tab === "mobile" && mobileAccounts.length === 0) ||
           (tab === "bank" && !hasBankAccount)) && (
           <p className="rounded-2xl border border-forest-900/15 bg-white px-5 py-4 leading-snug text-ink/85">
-            {d.unavailable}
+            unavailable
           </p>
         )}
       </div>
