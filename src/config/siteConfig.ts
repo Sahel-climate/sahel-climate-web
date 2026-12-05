@@ -199,8 +199,8 @@ const donate: DonateConfig = {
 
     {
       provider: "MTN Mobile Money",
-      number: "",
-      holder: "",
+      number: "77971123",
+      holder: "Sahel Climate Action",
     },
   ],
 
@@ -212,9 +212,9 @@ const donate: DonateConfig = {
     swift: "UNAFCMCX",
   },
 
-  international: {
-    link: "",
-  },
+  // international: {
+  //   link: "",
+  // },
 };
 
 // ─────────────────────────────────────────

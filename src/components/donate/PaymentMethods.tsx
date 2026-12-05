@@ -30,10 +30,10 @@ const PaymentMethods = ({ content }: PaymentMethodsProps) => {
       label: d.mobile,
     },
 
-    {
-      key: "card",
-      label: d.card,
-    },
+    // {
+    //   key: "card",
+    //   label: d.card,
+    // },
   ];
 
   const mobileAccounts = cfg.mobileMoney.filter(
@@ -143,7 +143,7 @@ const PaymentMethods = ({ content }: PaymentMethodsProps) => {
         )}
 
         {/* International card payment */}
-        {tab === "card" &&
+        {/* {tab === "card" &&
           (cfg.international.link ? (
             <a
               href={cfg.international.link}
@@ -157,7 +157,7 @@ const PaymentMethods = ({ content }: PaymentMethodsProps) => {
             <p className="rounded-2xl border border-forest-900/15 bg-white px-5 py-4 leading-snug text-ink/85">
               {d.cardSoon}
             </p>
-          ))}
+          ))} */}
 
         {/* Missing account configuration */}
         {((tab === "mobile" && mobileAccounts.length === 0) ||

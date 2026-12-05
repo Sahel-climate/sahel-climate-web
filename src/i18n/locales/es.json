@@ -164,6 +164,77 @@
       }
     ]
   },
+
+"field": {
+  "title": "Sobre el terreno",
+  "intro": "Descubra cómo nuestros programas se traducen en acciones concretas en las comunidades a las que servimos.",
+  "region": "Proyectos sobre el terreno",
+  "prev": "Proyecto anterior",
+  "next": "Proyecto siguiente",
+  "pause": "Pausar la presentación",
+  "play": "Reproducir la presentación",
+  "goTo": "Ir al proyecto",
+  "photoSoon": "Foto disponible próximamente",
+  "items": [
+    {
+      "id": "children-maroua",
+      "programme": "Protección de la infancia",
+      "year": "2025",
+      "figure": 125,
+      "unit": "niños",
+      "text": "Una comida caliente y equilibrada cada día, acompañada de charlas sobre higiene, derechos de la infancia y habilidades para la vida."
+    },
+    {
+      "id": "children-garoua",
+      "programme": "Protección de la infancia",
+      "year": "2025",
+      "figure": 73,
+      "unit": "niños",
+      "text": "Comidas calientes preparadas con alimentos locales, agua potable y un refrigerio, acompañados de charlas educativas."
+    },
+    {
+      "id": "health-north",
+      "programme": "Salud",
+      "year": "2025",
+      "figure": 35265,
+      "unit": "personas",
+      "text": "Sesiones comunitarias, programas de radio y pruebas voluntarias de detección de diabetes, cáncer y enfermedades cardíacas."
+    },
+    {
+      "id": "climate-far-north",
+      "programme": "Acción climática",
+      "year": "2025",
+      "figure": 21208,
+      "unit": "personas",
+      "text": "Sensibilización de las familias agricultoras sobre la conservación del agua y del suelo, las semillas resistentes a la sequía y la agroforestería."
+    },
+    {
+      "id": "food-maroua",
+      "programme": "Seguridad alimentaria",
+      "year": "2024",
+      "figure": 4520,
+      "unit": "hogares",
+      "text": "Maíz, mijo, sorgo, arroz y cacahuetes vendidos a precio de coste durante la temporada de escasez alimentaria, de junio a septiembre."
+    },
+    {
+      "id": "food-garoua",
+      "programme": "Seguridad alimentaria",
+      "year": "2024",
+      "figure": 2200,
+      "unit": "hogares",
+      "text": "Cereales cultivados en nuestras propias tierras agrícolas y vendidos a precio de coste para apoyar a los hogares locales."
+    },
+    {
+      "id": "wash-garoua-maroua",
+      "programme": "Agua e higiene",
+      "year": "2023",
+      "figure": 5794,
+      "unit": "hogares",
+      "text": "Sesiones de sensibilización sobre higiene en barrios de bajos ingresos: lavado de manos, tratamiento del agua y prevención del cólera."
+    }
+  ]
+},
+
   "impact": {
     "title": "Resultados que podemos mostrar",
     "intro": "Entre 2023 y 2025, SCA proporcionó ayuda alimentaria a 13.270 hogares en dos años y realizó campañas de sensibilización que llegaron a más de 180.000 personas.",

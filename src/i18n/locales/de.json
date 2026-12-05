@@ -164,6 +164,77 @@
       }
     ]
   },
+
+"field": {
+  "title": "Vor Ort",
+  "intro": "Entdecken Sie, wie unsere Programme in den Gemeinschaften, die wir unterstützen, in konkrete Maßnahmen umgesetzt werden.",
+  "region": "Projekte vor Ort",
+  "prev": "Vorheriges Projekt",
+  "next": "Nächstes Projekt",
+  "pause": "Diashow pausieren",
+  "play": "Diashow starten",
+  "goTo": "Zum Projekt",
+  "photoSoon": "Foto folgt in Kürze",
+  "items": [
+    {
+      "id": "children-maroua",
+      "programme": "Kinderschutz",
+      "year": "2025",
+      "figure": 125,
+      "unit": "Kinder",
+      "text": "Täglich eine warme, ausgewogene Mahlzeit, begleitet von Informationsveranstaltungen zu Hygiene, Kinderrechten und Alltagskompetenzen."
+    },
+    {
+      "id": "children-garoua",
+      "programme": "Kinderschutz",
+      "year": "2025",
+      "figure": 73,
+      "unit": "Kinder",
+      "text": "Warme Mahlzeiten aus lokalen Lebensmitteln, sauberes Trinkwasser und eine Zwischenmahlzeit, begleitet von Bildungsveranstaltungen."
+    },
+    {
+      "id": "health-north",
+      "programme": "Gesundheit",
+      "year": "2025",
+      "figure": 35265,
+      "unit": "Personen",
+      "text": "Aufklärungsveranstaltungen in Gemeinden, Radiosendungen und freiwillige Früherkennungsuntersuchungen zu Diabetes, Krebs und Herzerkrankungen."
+    },
+    {
+      "id": "climate-far-north",
+      "programme": "Klimaschutz",
+      "year": "2025",
+      "figure": 21208,
+      "unit": "Personen",
+      "text": "Aufklärung landwirtschaftlicher Familien über Wasser- und Bodenschutz, dürreresistentes Saatgut und Agroforstwirtschaft."
+    },
+    {
+      "id": "food-maroua",
+      "programme": "Ernährungssicherheit",
+      "year": "2024",
+      "figure": 4520,
+      "unit": "Haushalte",
+      "text": "Mais, Hirse, Sorghum, Reis und Erdnüsse werden während der Zeit der Nahrungsmittelknappheit von Juni bis September zum Selbstkostenpreis verkauft."
+    },
+    {
+      "id": "food-garoua",
+      "programme": "Ernährungssicherheit",
+      "year": "2024",
+      "figure": 2200,
+      "unit": "Haushalte",
+      "text": "Getreide aus eigenem landwirtschaftlichem Anbau wird zum Selbstkostenpreis verkauft, um lokale Haushalte zu unterstützen."
+    },
+    {
+      "id": "wash-garoua-maroua",
+      "programme": "Wasser und Hygiene",
+      "year": "2023",
+      "figure": 5794,
+      "unit": "Haushalte",
+      "text": "Hygieneschulungen in einkommensschwachen Stadtvierteln: Händewaschen, Wasseraufbereitung und Choleraprävention."
+    }
+  ]
+},
+
   "impact": {
     "title": "Ergebnisse, die wir vorweisen können",
     "intro": "Zwischen 2023 und 2025 unterstützte SCA innerhalb von zwei Jahren 13.270 Haushalte mit Nahrungsmitteln und führte Aufklärungskampagnen durch, die mehr als 180.000 Menschen erreichten.",

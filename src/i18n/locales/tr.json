@@ -164,6 +164,78 @@
       }
     ]
   },
+
+"field": {
+  "title": "Sahada",
+  "intro": "Programlarımızın hizmet verdiğimiz topluluklarda nasıl somut eylemlere dönüştüğünü keşfedin.",
+  "region": "Saha projeleri",
+  "prev": "Önceki proje",
+  "next": "Sonraki proje",
+  "pause": "Slayt gösterisini duraklat",
+  "play": "Slayt gösterisini başlat",
+  "goTo": "Projeye git",
+  "photoSoon": "Fotoğraf yakında eklenecek",
+  "items": [
+    {
+      "id": "children-maroua",
+      "programme": "Çocukların korunması",
+      "year": "2025",
+      "figure": 125,
+      "unit": "çocuk",
+      "text": "Her gün sıcak ve dengeli bir öğün ile hijyen, çocuk hakları ve yaşam becerileri üzerine bilgilendirme oturumları."
+    },
+    {
+      "id": "children-garoua",
+      "programme": "Çocukların korunması",
+      "year": "2025",
+      "figure": 73,
+      "unit": "çocuk",
+      "text": "Yerel gıda ürünleriyle hazırlanan sıcak yemekler, temiz içme suyu ve ara öğünlerin yanı sıra eğitici oturumlar."
+    },
+    {
+      "id": "health-north",
+      "programme": "Sağlık",
+      "year": "2025",
+      "figure": 35265,
+      "unit": "kişi",
+      "text": "Diyabet, kanser ve kalp hastalıklarına yönelik toplumsal bilgilendirme oturumları, radyo programları ve gönüllü sağlık taramaları."
+    },
+    {
+      "id": "climate-far-north",
+      "programme": "İklim eylemi",
+      "year": "2025",
+      "figure": 21208,
+      "unit": "kişi",
+      "text": "Çiftçi ailelere su ve toprak koruma, kuraklığa dayanıklı tohumlar ve tarımsal ormancılık konularında bilgilendirme."
+    },
+    {
+      "id": "food-maroua",
+      "programme": "Gıda güvenliği",
+      "year": "2024",
+      "figure": 4520,
+      "unit": "hane",
+      "text": "Haziran ile eylül arasındaki gıda kıtlığı döneminde mısır, darı, sorgum, pirinç ve yer fıstığının maliyet fiyatına satılması."
+    },
+    {
+      "id": "food-garoua",
+      "programme": "Gıda güvenliği",
+      "year": "2024",
+      "figure": 2200,
+      "unit": "hane",
+      "text": "Kendi tarım arazilerimizde yetiştirilen tahılların yerel haneleri desteklemek amacıyla maliyet fiyatına satılması."
+    },
+    {
+      "id": "wash-garoua-maroua",
+      "programme": "Su ve hijyen",
+      "year": "2023",
+      "figure": 5794,
+      "unit": "hane",
+      "text": "Düşük gelirli mahallelerde el yıkama, su arıtma ve koleradan korunma konularında hijyen eğitimleri."
+    }
+  ]
+},
+
+
   "impact": {
     "title": "Ortaya koyduğumuz sonuçlar",
     "intro": "SCA, 2023 ile 2025 arasında iki yıl içinde 13.270 haneye gıda desteği sağladı ve 180.000’den fazla kişiye ulaşan farkındalık kampanyaları yürüttü.",

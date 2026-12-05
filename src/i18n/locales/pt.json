@@ -164,6 +164,77 @@
       }
     ]
   },
+
+"field": {
+  "title": "No terreno",
+  "intro": "Descubra como os nossos programas se traduzem em ações concretas nas comunidades que apoiamos.",
+  "region": "Projetos no terreno",
+  "prev": "Projeto anterior",
+  "next": "Projeto seguinte",
+  "pause": "Pausar a apresentação",
+  "play": "Reproduzir a apresentação",
+  "goTo": "Ir para o projeto",
+  "photoSoon": "Fotografia disponível em breve",
+  "items": [
+    {
+      "id": "children-maroua",
+      "programme": "Proteção infantil",
+      "year": "2025",
+      "figure": 125,
+      "unit": "crianças",
+      "text": "Uma refeição quente e equilibrada todos os dias, acompanhada de sessões de sensibilização sobre higiene, direitos da criança e competências para a vida."
+    },
+    {
+      "id": "children-garoua",
+      "programme": "Proteção infantil",
+      "year": "2025",
+      "figure": 73,
+      "unit": "crianças",
+      "text": "Refeições quentes preparadas com alimentos locais, água potável e um lanche, acompanhados de sessões educativas."
+    },
+    {
+      "id": "health-north",
+      "programme": "Saúde",
+      "year": "2025",
+      "figure": 35265,
+      "unit": "pessoas",
+      "text": "Sessões comunitárias, programas de rádio e rastreios voluntários de diabetes, cancro e doenças cardíacas."
+    },
+    {
+      "id": "climate-far-north",
+      "programme": "Ação climática",
+      "year": "2025",
+      "figure": 21208,
+      "unit": "pessoas",
+      "text": "Sensibilização das famílias agrícolas para a conservação da água e do solo, a utilização de sementes resistentes à seca e a agrofloresta."
+    },
+    {
+      "id": "food-maroua",
+      "programme": "Segurança alimentar",
+      "year": "2024",
+      "figure": 4520,
+      "unit": "agregados familiares",
+      "text": "Milho, milhete, sorgo, arroz e amendoim vendidos a preço de custo durante o período de escassez alimentar, de junho a setembro."
+    },
+    {
+      "id": "food-garoua",
+      "programme": "Segurança alimentar",
+      "year": "2024",
+      "figure": 2200,
+      "unit": "agregados familiares",
+      "text": "Cereais cultivados nas nossas próprias terras agrícolas e vendidos a preço de custo para apoiar os agregados familiares locais."
+    },
+    {
+      "id": "wash-garoua-maroua",
+      "programme": "Água e higiene",
+      "year": "2023",
+      "figure": 5794,
+      "unit": "agregados familiares",
+      "text": "Sessões de sensibilização sobre higiene em bairros de baixos rendimentos: lavagem das mãos, tratamento da água e prevenção da cólera."
+    }
+  ]
+},
+
   "impact": {
     "title": "Resultados que podemos demonstrar",
     "intro": "Entre 2023 e 2025, a SCA prestou apoio alimentar a 13.270 agregados familiares em dois anos e realizou campanhas de sensibilização que alcançaram mais de 180.000 pessoas.",
