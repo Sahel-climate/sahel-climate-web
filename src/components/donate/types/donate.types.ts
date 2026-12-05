@@ -1,4 +1,4 @@
-export type PaymentMethod = "mobile" | "bank" | "card";
+export type PaymentMethod = "mobile" | "bank";
 
 export interface MobileMoneyAccount {
   provider: string;
@@ -19,9 +19,9 @@ export interface DonateConfig {
 
   bank: BankAccount;
 
-  international: {
-    link: string;
-  };
+  // international: {
+  //   link: string;
+  // };
 }
 
 export interface DonateContent {
@@ -32,7 +32,7 @@ export interface DonateContent {
   howT: string;
   mobile: string;
   bank: string;
-  card: string;
+  // card: string;
 
   number: string;
   holder: string;
@@ -45,9 +45,9 @@ export interface DonateContent {
   copy: string;
   copied: string;
 
-  cardCta: string;
-  cardSoon: string;
-  unavailable: string;
+  // cardCta: string;
+  // cardSoon: string;
+  // unavailable: string;
 
   reference: string;
   receipt: string;
