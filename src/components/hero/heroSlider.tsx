@@ -7,9 +7,9 @@ import { Autoplay, Pagination, A11y } from "swiper/modules";
 
 import { heroImages } from "./data/hero";
 
-import "swiper/css";
-import "swiper/css/pagination";
-import "./hero.css";
+// import "swiper/css";
+// import "swiper/css/pagination";
+// import "./hero.css";
 
 const HeroSlider = () => {
   const { t, i18n } = useTranslation();
